@@ -1,0 +1,7 @@
+node_modules/
+playwright-report/
+test-results/
+package-lock.json
+
+# Keep the lockfile shipped with the bundled upstream source.
+!package-lock.json

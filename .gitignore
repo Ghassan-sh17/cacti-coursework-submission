@@ -1,0 +1,9 @@
+/.lab/
+/.venv/
+__pycache__/
+.env
+.env.*
+/cacti/include/config.php
+/cacti/include/config.php.new
+*.rrd
+*.log
